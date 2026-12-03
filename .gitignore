@@ -49,10 +49,7 @@ frontend/node_modules/
 frontend/dist/
 frontend/playwright-report/
 frontend/test-results/
-frontend/qa/*
-!frontend/qa/phase4c2a/
-frontend/qa/phase4c2a/*
-!frontend/qa/phase4c2a/release-manifest.json
+frontend/qa/
 *.log
 *.exe
 *.zip

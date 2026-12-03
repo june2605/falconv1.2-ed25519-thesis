@@ -11,7 +11,7 @@ import tempfile
 
 
 ROOT = Path(__file__).resolve().parent.parent
-APPROVED = ROOT / 'frontend/qa/phase4c2a/release-manifest.json'
+APPROVED = ROOT / 'packaging/approved-release-manifest.json'
 SETUP_NAME = 'HybridSign-Setup-Phase4C2B-win-x64.exe'
 CANDIDATE_SETUP_NAME = 'HybridSign-Setup-0.1.0-rc1-win-x64.exe'
 
