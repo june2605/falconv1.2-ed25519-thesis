@@ -1,0 +1,11 @@
+# Bàn luận và kết luận
+
+Luận văn hoàn thiện đường triển khai và đánh giá một mô hình ký nối tiếp đã có. Phép thử xác nhận bộ xác minh yêu cầu khuôn hai vùng chứa đúng và cả hai chữ ký hợp lệ theo cặp khóa được cung cấp. Thay đổi một ký tự ở chữ ký Ed25519 vẫn giữ hình thức vùng chứa nhưng làm đổi tiền băm đầu vào của Falcon. Bằng chứng này làm rõ sự liên kết byte giữa hai lớp. Khả năng chống giả mạo và chống tách chữ ký của tổ hợp cần được đánh giá trong mô hình an toàn riêng. [2], [8]
+
+Với PDF 10 MiB trên Windows, trung vị hiệu ghép cặp của ký và xuất là 90,438 ms so với Ed25519 và 129,408 ms so với Falcon-512. Trung vị tỷ số ghép cặp tương ứng là 1,559 và 2,049. Các kết quả phản ánh cả xử lý chữ ký, xây dựng vùng chứa, đọc ghi tệp và xác minh ứng viên. Phần tăng kích thước PDF lai là 4 626 byte với cách bố trí mặc định. Trong phép đo lời gọi thuật toán, Falcon-512 ký chậm hơn và xác minh nhanh hơn Ed25519 trên thông điệp 64 byte ở ba môi trường đã thử. Hai thứ tự hiệu năng thuộc các ranh giới thao tác khác nhau.
+
+Độ trễ của Ed25519 với PDF 10 MiB cao hơn trên cả ba phiên macOS Intel so với hai nhóm runner còn lại. Máy, ảnh hệ thống, thư viện native và điều kiện chạy cùng thay đổi. Số đo cho thấy khác biệt giữa các cấu hình đã thử. Phép đo hiện thời chưa tách được ảnh hưởng của từng yếu tố. Ma trận trao đổi dữ liệu có 9/9 phép xác minh đạt, gồm sáu phép chéo hệ và ba phép trong cùng hệ ở phiên khác. Kết quả áp dụng cho định dạng nguyên mẫu và tệp trao đổi đã kiểm tra.
+
+Tệp nguồn giữ nguyên sau ký. Thử nghiệm với tài liệu một trang, nhiều trang và có ảnh đánh giá tính đúng của luồng ứng dụng trên các cấu trúc được chọn. Đối chiếu hai chữ ký và khả năng render trang là hai phép kiểm tra riêng. Kết quả cho thấy nguyên mẫu có thể dùng để trình bày và nghiên cứu chi phí của mô hình lai trên tập PDF đã kiểm tra.
+
+Những giới hạn còn lại gồm nguồn tin cậy của khóa công khai, thời gian ký, chứng cứ về biểu diễn byte duy nhất của chữ ký Falcon native và khả năng trao đổi với hệ thống dùng chuẩn chữ ký PDF. Bộ thử nghiệm hiện có kiểm tra các sửa đổi cụ thể và sai khóa, nên phạm vi kết luận là hành vi đã quan sát. Danh tính và mức độ tin cậy của người ký cần bằng chứng nằm ngoài phép xác minh chữ ký. [8]-[11]

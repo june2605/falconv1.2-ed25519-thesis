@@ -1,0 +1,552 @@
+{
+  "schema_version": 1,
+  "local_date": "2026-12-03",
+  "timezone": "Asia/Bangkok",
+  "source_checkout": "6a697251f81c13b763453a780784fa79a4a07d7c",
+  "environment": {
+    "os": "Windows 11 Pro 25H2 x64",
+    "build": "26200.9974",
+    "webview2_installed": "158.0.4370.45",
+    "python": "3.11.9",
+    "pytest": "9.2.0",
+    "node": "26.13.0",
+    "npm": "11.20.0",
+    "vite": "8.3.6"
+  },
+  "automated_suites": [
+    {
+      "suite": "pytest",
+      "local_log_basename": "pytest-full.log",
+      "local_report_basename": "pytest-full.xml",
+      "command": "python -X utf8 -B -m pytest -q -p no:cacheprovider --basetemp <new-fixtures> --junitxml <new-xml>",
+      "environment": "existing .venv",
+      "exit": 2,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "collection_errors": 2,
+      "xfailed": 0,
+      "xpassed": 0,
+      "pytest_seconds": 2.24,
+      "errors": [
+        {
+          "test_file": "tests/test_research_phase55.py",
+          "message": "ModuleNotFoundError: No module named 'yaml'"
+        },
+        {
+          "test_file": "tests/test_research_phase55c_orchestration.py",
+          "message": "ModuleNotFoundError: No module named 'yaml'"
+        }
+      ]
+    },
+    {
+      "suite": "pytest",
+      "local_log_basename": "pytest-repeat.log",
+      "local_report_basename": "pytest-repeat.xml",
+      "command": "python -X utf8 -B -m pytest -q -p no:cacheprovider --basetemp <new-fixtures> --junitxml <new-xml>",
+      "environment": "existing .venv and PyYAML 6.0.3 from the existing research environment",
+      "exit": 1,
+      "passed": 1758,
+      "failed": 1,
+      "skipped": 8,
+      "collection_errors": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "pytest_seconds": 256.88,
+      "failure_details": {
+        "test_node_id": "tests/test_desktop_demo.py::test_real_desktop_create_sign_verify_tamper_lock_and_restart",
+        "probe_exit": 1,
+        "stage": "cancelled verification clears VALID",
+        "phase": "typing",
+        "error": "native dialog deadline",
+        "dialog_foreground": true,
+        "owned_foreground": true,
+        "focused_edit": false,
+        "confirmed_prior_checks": [
+          "signed output was independently valid on disk",
+          "cancelling verification cleared stale VALID"
+        ]
+      }
+    },
+    {
+      "suite": "pytest",
+      "local_log_basename": "pytest-confirm.log",
+      "local_report_basename": "pytest-confirm.xml",
+      "command": "python -X utf8 -B -m pytest -q -p no:cacheprovider --basetemp <new-fixtures> --junitxml <new-xml>",
+      "environment": "fresh checkout, same .venv and PyYAML overlay",
+      "exit": 0,
+      "passed": 1759,
+      "failed": 0,
+      "skipped": 8,
+      "collection_errors": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "pytest_seconds": 246.24,
+      "previously_failed_test_passed": true
+    },
+    {
+      "command": "npm run typecheck",
+      "name": "typescript",
+      "exit": 0,
+      "seconds": 7.109,
+      "local_log_basename": "typescript.log"
+    },
+    {
+      "command": "npm run build",
+      "name": "vite",
+      "exit": 0,
+      "seconds": 11.203,
+      "local_log_basename": "vite.log"
+    },
+    {
+      "command": "npm run test:e2e",
+      "name": "playwright",
+      "exit": 0,
+      "seconds": 313.25,
+      "local_log_basename": "playwright.log",
+      "passed": 266,
+      "failed": 0,
+      "skipped": 0,
+      "xfailed": 0,
+      "xpassed": 0
+    }
+  ],
+  "packaged_rc1": {
+    "version": "0.1.0-rc1",
+    "method": "Windows UI Automation and native Open, Save and password dialogs",
+    "complete_attempt": 9,
+    "exit": 0,
+    "cases_passed": 10,
+    "cases_failed": 0,
+    "screenshot_pixels": [
+      1584,
+      992
+    ]
+  },
+  "functional_cases": [
+    {
+      "test": "KT01",
+      "status": "PASS",
+      "method": "automated packaged RC1 with native Windows dialogs",
+      "screenshot": "KT01-vault-created.png",
+      "vault_bytes": 2416,
+      "state": "Locked",
+      "encrypted_roundtrip": true,
+      "private_keys_not_present_as_plaintext": true
+    },
+    {
+      "test": "KT02",
+      "status": "PASS",
+      "method": "automated packaged RC1 with native Windows dialogs",
+      "screenshot": "KT02-vault-unlocked.png",
+      "same_hybrid_key_id": true
+    },
+    {
+      "test": "KT03",
+      "status": "PASS",
+      "method": "automated packaged RC1 with native Windows dialogs",
+      "screenshot": "KT03-wrong-password.png",
+      "message": "Check the password and try again. A damaged vault can also prevent unlocking.",
+      "signing_blocked_for_selected_pdf": true,
+      "vault_sha256_preserved": true
+    },
+    {
+      "test": "KT04",
+      "status": "PASS",
+      "method": "automated packaged RC1 with native Windows dialogs",
+      "screenshot": "KT04-signed.png",
+      "original_preserved": true,
+      "independently_verified": true,
+      "output_size": 5368
+    },
+    {
+      "test": "KT05",
+      "status": "PASS",
+      "method": "automated packaged RC1 with native Windows dialogs",
+      "screenshot": "KT05-valid.png",
+      "result": "HYBRID VALID"
+    },
+    {
+      "test": "KT06",
+      "status": "PASS",
+      "method": "automated packaged RC1 with native Windows dialogs",
+      "screenshot": "KT06-tampered.png",
+      "result": "HYBRID INVALID",
+      "changed_start": 478,
+      "changed_span_bytes": 8,
+      "both_signature_containers_preserved": true
+    },
+    {
+      "test": "KT07",
+      "status": "PASS",
+      "method": "automated packaged RC1 with native Windows dialogs",
+      "screenshot": "KT07-wrong-key.png",
+      "result": "HYBRID INVALID",
+      "both_public_keys_differ": true
+    },
+    {
+      "test": "KT08",
+      "status": "PASS",
+      "method": "automated packaged RC1 with native Windows dialogs",
+      "screenshot": "KT08-recovered.png",
+      "new_process": true,
+      "same_hybrid_key_id": true,
+      "signed_before_restart_verified": true,
+      "signing_blocked_when_locked": true
+    },
+    {
+      "test": "KT09",
+      "status": "PASS",
+      "method": "automated packaged RC1 with native Windows dialogs",
+      "screenshot": "KT09-unsigned.png",
+      "result": "HYBRID INVALID"
+    },
+    {
+      "test": "KT10",
+      "status": "PASS",
+      "method": "actual cryptographic libraries and verify_bytes",
+      "screenshot": null,
+      "result": {
+        "matching_ed25519": true,
+        "matching_falcon_512": false,
+        "structure": "accepted",
+        "ed25519": true,
+        "falcon_512": false,
+        "hybrid": false,
+        "native_call_order": [
+          "ed25519",
+          "falcon_512"
+        ]
+      }
+    },
+    {
+      "test": "KT11",
+      "status": "PASS",
+      "method": "actual cryptographic libraries and verify_bytes",
+      "screenshot": null,
+      "result": {
+        "matching_ed25519": false,
+        "matching_falcon_512": true,
+        "structure": "accepted",
+        "ed25519": false,
+        "falcon_512": true,
+        "hybrid": false,
+        "native_call_order": [
+          "ed25519",
+          "falcon_512"
+        ]
+      }
+    },
+    {
+      "test": "KT12",
+      "status": "PASS",
+      "method": "automated packaged RC1 with native Windows dialogs",
+      "screenshot": "KT12-image-valid.png",
+      "pdfs": [
+        {
+          "original": "text-single.pdf",
+          "signed": "text-single-signed.pdf",
+          "pages_expected": 1,
+          "contains_image": false,
+          "original_bytes": 617,
+          "signed_bytes": 5243,
+          "original_preserved": true,
+          "native_valid": true,
+          "independent_valid": true
+        },
+        {
+          "original": "text-multi.pdf",
+          "signed": "text-multi-signed.pdf",
+          "pages_expected": 3,
+          "contains_image": false,
+          "original_bytes": 1197,
+          "signed_bytes": 5823,
+          "original_preserved": true,
+          "native_valid": true,
+          "independent_valid": true
+        },
+        {
+          "original": "image.pdf",
+          "signed": "image-signed.pdf",
+          "pages_expected": 1,
+          "contains_image": true,
+          "original_bytes": 14024,
+          "signed_bytes": 18650,
+          "original_preserved": true,
+          "native_valid": true,
+          "independent_valid": true
+        }
+      ]
+    }
+  ],
+  "component_verification": {
+    "key_matrix": [
+      {
+        "matching_ed25519": true,
+        "matching_falcon_512": true,
+        "structure": "accepted",
+        "ed25519": true,
+        "falcon_512": true,
+        "hybrid": true,
+        "native_call_order": [
+          "ed25519",
+          "falcon_512"
+        ]
+      },
+      {
+        "matching_ed25519": true,
+        "matching_falcon_512": false,
+        "structure": "accepted",
+        "ed25519": true,
+        "falcon_512": false,
+        "hybrid": false,
+        "native_call_order": [
+          "ed25519",
+          "falcon_512"
+        ]
+      },
+      {
+        "matching_ed25519": false,
+        "matching_falcon_512": true,
+        "structure": "accepted",
+        "ed25519": false,
+        "falcon_512": true,
+        "hybrid": false,
+        "native_call_order": [
+          "ed25519",
+          "falcon_512"
+        ]
+      },
+      {
+        "matching_ed25519": false,
+        "matching_falcon_512": false,
+        "structure": "accepted",
+        "ed25519": false,
+        "falcon_512": false,
+        "hybrid": false,
+        "native_call_order": [
+          "ed25519",
+          "falcon_512"
+        ]
+      }
+    ],
+    "missing_containers": {
+      "structure": "pair.markers",
+      "ed25519": null,
+      "falcon_512": null,
+      "hybrid": false,
+      "native_call_order": []
+    },
+    "ed25519_container_control": {
+      "changed_byte_offset": 857,
+      "ed25519_message_unchanged": true,
+      "falcon_native_signature_unchanged": true,
+      "falcon_prehash_changed": true,
+      "falcon_prehash_bytes": 64,
+      "structure": "accepted",
+      "ed25519": false,
+      "falcon_512": false,
+      "hybrid": false,
+      "native_call_order": [
+        "ed25519",
+        "falcon_512"
+      ]
+    },
+    "sample_layout": {
+      "original_bytes": 742,
+      "signed_bytes": 5368,
+      "ed25519": {
+        "range": [
+          0,
+          824,
+          1115,
+          21
+        ],
+        "gap": [
+          824,
+          1115
+        ],
+        "end": 1136,
+        "native_signature_bytes": 64
+      },
+      "falcon_512": {
+        "range": [
+          0,
+          1217,
+          5348,
+          20
+        ],
+        "gap": [
+          1217,
+          5348
+        ],
+        "end": 5368,
+        "native_signature_bytes": 652
+      }
+    }
+  },
+  "pdf_readability": {
+    "reader": "Windows.Data.Pdf",
+    "pdfs": [
+      {
+        "original": "text-single.pdf",
+        "signed": "text-single-signed.pdf",
+        "pages": 1,
+        "original_bytes": 617,
+        "signed_bytes": 5243,
+        "added_bytes": 4626,
+        "page_pixels_identical": true,
+        "rendered_dimensions": [
+          [
+            1200,
+            1553
+          ]
+        ]
+      },
+      {
+        "original": "text-multi.pdf",
+        "signed": "text-multi-signed.pdf",
+        "pages": 3,
+        "original_bytes": 1197,
+        "signed_bytes": 5823,
+        "added_bytes": 4626,
+        "page_pixels_identical": true,
+        "rendered_dimensions": [
+          [
+            1200,
+            1553
+          ],
+          [
+            1200,
+            1553
+          ],
+          [
+            1200,
+            1553
+          ]
+        ]
+      },
+      {
+        "original": "image.pdf",
+        "signed": "image-signed.pdf",
+        "pages": 1,
+        "original_bytes": 14024,
+        "signed_bytes": 18650,
+        "added_bytes": 4626,
+        "page_pixels_identical": true,
+        "rendered_dimensions": [
+          [
+            1200,
+            1553
+          ]
+        ]
+      }
+    ]
+  },
+  "integrity": {
+    "rc1_inventory": {
+      "matched": 16,
+      "total": 16,
+      "mismatches": []
+    },
+    "rc1_payload": {
+      "matched": 138,
+      "total": 138,
+      "mismatches": []
+    },
+    "historical_qa": {
+      "matched": 49,
+      "total": 49,
+      "mismatches": []
+    },
+    "source_baseline": {
+      "matched": 37,
+      "total": 37,
+      "mismatches": []
+    },
+    "historical_payload": {
+      "matched": 138,
+      "total": 138,
+      "mismatches": []
+    },
+    "historical_release_artifacts": {
+      "matched": 3,
+      "total": 3,
+      "mismatches": []
+    },
+    "historical_benchmarks": {
+      "matched": 15,
+      "total": 15,
+      "mismatches": []
+    },
+    "pilot_and_c8": {
+      "matched": 96,
+      "total": 96,
+      "mismatches": []
+    },
+    "main_campaign": {
+      "matched": 179,
+      "total": 179,
+      "mismatches": []
+    },
+    "legacy_release_manifest": {
+      "matched": 1,
+      "total": 1,
+      "mismatches": []
+    },
+    "public_sample_and_frozen_fixture_file": {
+      "matched": 2,
+      "total": 2,
+      "mismatches": []
+    },
+    "frozen_measurement_blobs": {
+      "matched": 14,
+      "total": 14,
+      "mismatches": []
+    },
+    "legacy_fixture_cases": {
+      "matched": 2,
+      "total": 2,
+      "mismatches": []
+    },
+    "rc1_inventory_sha256": "ca1c9302e33b5883c1773fc07b2ef6619d83be9a418d9bdbc63de6b34be3ac43",
+    "rc1_release_sha256": {
+      "portable/HybridSign/HybridSign.exe": "3df62547f4645283038ea49763a9324674bcbbba77a4f5594a5da11b1d8cce0a",
+      "portable/HybridSign-0.1.0-rc1-win-x64-portable.zip": "313a7ad56fbb1ef61ce43631df1becad7abf32c764b2191e367f889e36d0cdfb",
+      "installer/HybridSign-Setup-0.1.0-rc1-win-x64.exe": "6c7094d2ef9432674368df5f13552d96e4099e9f97343ee0a25f2fd46d888090"
+    }
+  },
+  "authenticode": {
+    "portable_exe": "NotSigned",
+    "installer_exe": "NotSigned"
+  },
+  "not_run": [
+    "human-operated acceptance on the target demonstration computer",
+    "clean Windows machine or VM acceptance"
+  ],
+  "published_fixture_evidence_sha256": {
+    "diagrams/editable/01-ky-lai.svg": "b185f173cc6986177e35f4ac415f78eba76e104c63ba35011f39f161c5c1327c",
+    "diagrams/editable/02-xac-minh-lai.svg": "76d9a3be6e824307ea68956dd7d19b13571c603c0a93ae2bb08415c1d3bfba03",
+    "diagrams/editable/03-pham-vi-byte.svg": "fb4d408ddc4b2410d0841796091c43cec77219322c37f65defc3a573ce3b1cad",
+    "diagrams/editable/04-kien-truc-desktop.svg": "c8fe832713d95d41c73cb6c49c75cc5db04b29cb4243c7d00949bcd3f62897f4",
+    "diagrams/exported/01-ky-lai.png": "b0fdd763888d6f9a644227e55af6e8b6a4a1245235cd20dd0b7d228ec2f1241e",
+    "diagrams/exported/02-xac-minh-lai.png": "5e34560b4eea66c0f13ed4f3d0ab883fa6bb1e4404baaeb15861f1e961f87156",
+    "diagrams/exported/03-pham-vi-byte.png": "1dcbbe319120fca61aa666a81b82aefc9e1162e0c19ea33e391315b3ffbd36c3",
+    "diagrams/exported/04-kien-truc-desktop.png": "dfc7c5109d081958280987329a238fa642036a1fce692e696b33d2e7d08f4ebf",
+    "testing/component_probe.py": "9dcc8c1e6e08c120d274fd1fade48fdac3e1ff521cf5565d3ed390fb5573b46e",
+    "testing/desktop_probe.py": "b08b624efd9a729be250b1a77746891b5aff0701baaf6655a4f43ed0cd2b76a6",
+    "testing/pdf_readability_probe.py": "ab0302bf9243ae5f8e14045a4488aca2efa96ec58dce9bc2c8d228f3c02fd122",
+    "testing/render-fixture.ps1": "a17dece39f2472597a05ab25f68521ba4b5f8b3f735861299431d383e756be4b",
+    "testing/screenshots/dashboard.png": "93919d7b644bff478df273078a81cc6979a8d5a5ab0b9756a5d76c38d1aa5d32",
+    "testing/screenshots/KT01-vault-created.png": "ce498393153f52fff10c643bfce261490316eec347330a8de17fb5276601c06f",
+    "testing/screenshots/KT02-vault-unlocked.png": "3e9d38fb27395a4289253786b36927cea39e922760bc270bf6ef891b1e5d24cc",
+    "testing/screenshots/KT03-wrong-password.png": "29138ca849542622b9523b38764fb62bfdc1bbbbb4017be3aa826d5755ac1162",
+    "testing/screenshots/KT04-signed.png": "9c219c6290f229b61ab7ad85ad3eaa122118affd3f2e212580253212f969c14b",
+    "testing/screenshots/KT05-valid.png": "a1bc5585ef68997d58804d773c6d07624a2abaccfde18f958b0b18ca4a79fd4f",
+    "testing/screenshots/KT06-tampered.png": "dbd9af02c00df2979580fb91e87cad38090815fb4d5d97585f27ecec52318c12",
+    "testing/screenshots/KT07-wrong-key.png": "a89f5e539e2d6e9905d25d2d9eeeb5969ecff782ee7a8513049533b183dcf568",
+    "testing/screenshots/KT08-recovered.png": "0a87436611334daa6c71c130667726e0acf787251667b3751229a90ba3fc37fe",
+    "testing/screenshots/KT09-unsigned.png": "829bd54c06190a50a82a716b5f0f9439b21db9955f9cf7a9e740126b9908f117",
+    "testing/screenshots/KT12-image-valid.png": "4236dbfd7ff7575406856c83707865a531d4cdf13c0bb679948b498eb2572a1f"
+  }
+}

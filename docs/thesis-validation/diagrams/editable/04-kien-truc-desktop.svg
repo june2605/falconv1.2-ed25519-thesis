@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1460 782" width="1460" height="782" role="img" aria-label="Kiến trúc ứng dụng ký số cục bộ">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#49616b"/></marker></defs>
+<rect width="1460" height="782" fill="white"/>
+<text x="730.0" y="61" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#14232d">Kiến trúc ứng dụng ký số cục bộ</text>
+<rect x="68" y="108" width="1324" height="459" rx="22" fill="#ffffff" stroke="#1f4d66" stroke-width="2.4"/>
+<text x="730" y="157" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#1f4d66">Ứng dụng desktop Windows</text>
+<rect x="110" y="198" width="388" height="110" rx="12" fill="#eaf2f6" stroke="#49616b" stroke-width="2.4"/>
+<text x="304.0" y="246.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#14232d">React trong WebView2</text>
+<text x="304.0" y="277.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#14232d">Giao diện ký và xác minh</text>
+<rect x="535" y="198" width="390" height="110" rx="12" fill="#f5f7f8" stroke="#49616b" stroke-width="2.4"/>
+<text x="730.0" y="246.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#14232d">Cầu nối cục bộ</text>
+<text x="730.0" y="277.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#14232d">Giới hạn phương thức truy cập</text>
+<rect x="963" y="198" width="386" height="110" rx="12" fill="#eaf2f6" stroke="#49616b" stroke-width="2.4"/>
+<text x="1156.0" y="246.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#14232d">Hộp thoại Windows</text>
+<text x="1156.0" y="277.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#14232d">Chọn tệp và nhập mật khẩu</text>
+<path d="M 498,253 526,253" stroke="#49616b" fill="none" stroke-width="3.1" marker-end="url(#arrow)"/>
+<path d="M 925,253 955,253" stroke="#49616b" fill="none" stroke-width="3.1" marker-end="url(#arrow)"/>
+<rect x="405" y="390" width="650" height="110" rx="12" fill="#eaf2f6" stroke="#49616b" stroke-width="2.4"/>
+<text x="730.0" y="438.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#14232d">Luồng xử lý Python</text>
+<text x="730.0" y="469.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#14232d">Quản lý khóa, ký và xác minh PDF</text>
+<path d="M 730,308 730,382" stroke="#49616b" fill="none" stroke-width="3.1" marker-end="url(#arrow)"/>
+<path d="M 1156,308 1156,445 1063,445" stroke="#49616b" fill="none" stroke-width="3.1" marker-end="url(#arrow)"/>
+<rect x="85" y="631" width="399" height="104" rx="12" fill="#f5f7f8" stroke="#49616b" stroke-width="2.4"/>
+<text x="284.5" y="676.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#14232d">PDF nguồn</text>
+<text x="284.5" y="707.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#14232d">Đọc dãy byte đầu vào</text>
+<rect x="532" y="631" width="396" height="104" rx="12" fill="#f5f7f8" stroke="#49616b" stroke-width="2.4"/>
+<text x="730.0" y="676.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#14232d">Kho khóa mã hóa</text>
+<text x="730.0" y="707.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#14232d">Lưu trên đĩa cục bộ</text>
+<rect x="978" y="631" width="399" height="104" rx="12" fill="#f5f7f8" stroke="#49616b" stroke-width="2.4"/>
+<text x="1177.5" y="676.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#14232d">PDF đã ký</text>
+<text x="1177.5" y="707.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#14232d">Xuất sau tự xác minh</text>
+<path d="M 285,631 285,445 397,445" stroke="#49616b" fill="none" stroke-width="3.1" marker-end="url(#arrow)"/>
+<path d="M 730,631 730,508" stroke="#49616b" fill="none" stroke-width="3.1" marker-end="url(#arrow)"/>
+<path d="M 1055,469 1177,469 1177,623" stroke="#49616b" fill="none" stroke-width="3.1" marker-end="url(#arrow)"/>
+<text x="758" y="596" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#14232d">Mở kho trên máy</text>
+</svg>

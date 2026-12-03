@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 684" width="1500" height="684" role="img" aria-label="Ranh giới byte của PDF đã ký">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#49616b"/></marker></defs>
+<rect width="1500" height="684" fill="white"/>
+<text x="750.0" y="61" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#14232d">Ranh giới byte của PDF đã ký</text>
+<rect x="104" y="164" width="244" height="95" rx="0" fill="#eaf2f6" stroke="#49616b" stroke-width="2.4"/>
+<text x="226.0" y="199" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#14232d">PDF gốc</text>
+<text x="226.0" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#14232d">P</text>
+<rect x="348" y="164" width="156" height="95" rx="0" fill="#eaf2f6" stroke="#49616b" stroke-width="2.4"/>
+<text x="426.0" y="199" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#14232d">Đầu E</text>
+<text x="426.0" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#14232d">ByteRange</text>
+<rect x="504" y="164" width="224" height="95" rx="0" fill="#fff1dc" stroke="#49616b" stroke-width="2.4"/>
+<text x="616.0" y="199" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#14232d">Khoảng G_E</text>
+<text x="616.0" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#14232d">SigLength, Contents</text>
+<rect x="728" y="164" width="104" height="95" rx="0" fill="#eaf2f6" stroke="#49616b" stroke-width="2.4"/>
+<text x="780.0" y="199" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#14232d">Cuối E</text>
+<text x="780.0" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#14232d">Dấu đóng</text>
+<rect x="832" y="164" width="154" height="95" rx="0" fill="#eaf2f6" stroke="#49616b" stroke-width="2.4"/>
+<text x="909.0" y="199" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#14232d">Đầu F</text>
+<text x="909.0" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#14232d">ByteRange</text>
+<rect x="986" y="164" width="268" height="95" rx="0" fill="#fff1dc" stroke="#49616b" stroke-width="2.4"/>
+<text x="1120.0" y="199" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#14232d">Khoảng G_F</text>
+<text x="1120.0" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#14232d">SigLength, Contents</text>
+<rect x="1254" y="164" width="146" height="95" rx="0" fill="#eaf2f6" stroke="#49616b" stroke-width="2.4"/>
+<text x="1327.0" y="199" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#14232d">Cuối F</text>
+<text x="1327.0" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#14232d">Dấu đóng</text>
+<text x="468" y="123" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#14232d">Trạng thái E gồm P và vùng chứa Ed25519</text>
+<path d="M 104,143 832,143" stroke="#49616b" fill="none" stroke-width="3.1"/>
+<text x="1116" y="123" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#14232d">Vùng chứa Falcon-512</text>
+<path d="M 832,143 1400,143" stroke="#49616b" fill="none" stroke-width="3.1"/>
+<path d="M 104,260 104,272" stroke="#49616b" fill="none" stroke-width="3.1"/>
+<text x="104" y="298" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#14232d">0</text>
+<path d="M 348,260 348,272" stroke="#49616b" fill="none" stroke-width="3.1"/>
+<text x="348" y="298" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#14232d">742</text>
+<path d="M 504,260 504,272" stroke="#49616b" fill="none" stroke-width="3.1"/>
+<text x="504" y="298" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#14232d">824</text>
+<path d="M 728,260 728,272" stroke="#49616b" fill="none" stroke-width="3.1"/>
+<text x="728" y="298" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#14232d">1115</text>
+<path d="M 832,260 832,272" stroke="#49616b" fill="none" stroke-width="3.1"/>
+<text x="832" y="298" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#14232d">1136</text>
+<path d="M 986,260 986,272" stroke="#49616b" fill="none" stroke-width="3.1"/>
+<text x="986" y="298" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#14232d">1217</text>
+<path d="M 1254,260 1254,272" stroke="#49616b" fill="none" stroke-width="3.1"/>
+<text x="1254" y="298" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#14232d">5348</text>
+<path d="M 1400,260 1400,272" stroke="#49616b" fill="none" stroke-width="3.1"/>
+<text x="1400" y="298" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#14232d">5368</text>
+<text x="104" y="350" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#14232d">Các đoạn ghép để ký Ed25519</text>
+<rect x="104" y="371" width="400" height="58" rx="0" fill="#eaf2f6" stroke="#49616b" stroke-width="2.4"/>
+<rect x="728" y="371" width="104" height="58" rx="0" fill="#eaf2f6" stroke="#49616b" stroke-width="2.4"/>
+<text x="304.0" y="409" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="#14232d">[0, 824)</text>
+<text x="780.0" y="409" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#14232d">21 byte</text>
+<text x="838" y="455" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#14232d">Đoạn cuối Ed25519 là [1115, 1136).</text>
+<text x="104" y="486" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#14232d">Các đoạn đưa vào SHAKE256 trước khi ký Falcon-512</text>
+<rect x="104" y="506" width="882" height="58" rx="0" fill="#eaf2f6" stroke="#49616b" stroke-width="2.4"/>
+<rect x="1254" y="506" width="146" height="58" rx="0" fill="#eaf2f6" stroke="#49616b" stroke-width="2.4"/>
+<text x="545.0" y="545" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#14232d">[0, 1217), bao phủ toàn bộ E</text>
+<text x="1327.0" y="545" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#14232d">20 byte</text>
+<text x="1400" y="592" text-anchor="end" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#14232d">Đoạn cuối Falcon là [5348, 5368).</text>
+<text x="750" y="641" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#14232d">Hai khoảng màu vàng là khoảng loại trừ của từng lớp. Minh họa từ mẫu 742 byte, sơ đồ không theo tỷ lệ.</text>
+</svg>
