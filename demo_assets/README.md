@@ -27,6 +27,6 @@ length. This is a demonstration fixture, not a PDF conformance test suite.
 Signature containers remain the project's inherited custom format; no
 CMS/PAdES or general PDF-reader signature compatibility is implied.
 
-See [Phase 4C.1 demo readiness](../docs/phase4c1-demo-readiness.md) for preparation,
+See [Phase 4C.1 demo readiness](https://github.com/june2605/falconv1.2-ed25519-thesis/blob/6d781ffe154cec2b0352c16a07eede6752686843/docs/phase4c1-demo-readiness.md) for preparation,
 the live script, evidence and remaining manual checks. Do not store real vaults
 or signed personal documents in this directory.

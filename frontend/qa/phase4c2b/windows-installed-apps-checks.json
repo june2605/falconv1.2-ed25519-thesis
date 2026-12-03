@@ -1,8 +1,0 @@
-{
-  "passed": true,
-  "windowsInstalledAppsEntry": true,
-  "viaSettingsMenu": true,
-  "nativeUninstallConfirmation": true,
-  "registryRemoved": true,
-  "noInstalledFilesOrShortcutsLeft": true
-}
