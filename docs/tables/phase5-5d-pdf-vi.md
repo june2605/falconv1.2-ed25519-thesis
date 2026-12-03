@@ -1,6 +1,6 @@
 # Phụ lục - Bảng so sánh PDF trên ba môi trường CI
 
-Nguồn là chín phiên main của run `44705704103`, nguồn đo `613a46d06930ffd9224afa557fa90992e3a56a2a`. Số liệu lấy từ `summary-main.json` đã đối chiếu với CSV của từng phiên. Phân vị dùng quy tắc Type 7. SD mẫu dùng mẫu số n - 1. Số liệu làm tròn ba chữ số thập phân khi trình bày. [Nguồn và phương pháp](../phase5-5d-thesis-integration.md)
+Nguồn là chín phiên main của run `44705704103`, nguồn đo `613a46d06930ffd9224afa557fa90992e3a56a2a`. Số liệu lấy từ `summary-main.json` đã đối chiếu với CSV của từng phiên. Phân vị dùng quy tắc Type 7. SD mẫu dùng mẫu số n - 1. Số liệu làm tròn ba chữ số thập phân khi trình bày. [Nguồn và phương pháp](https://github.com/june2605/falconv1.2-ed25519-thesis/blob/6d781ffe154cec2b0352c16a07eede6752686843/docs/phase5-5d-thesis-integration.md)
 
 ## Ký và xuất
 

@@ -1,38 +1,17 @@
+# HybridSign contributor notes
 
-# Falcon-Ed25519 Thesis Project
+## Scope
 
-## Project objective
-Develop a research-grade hybrid digital signature application
-for PDF documents using Falcon-512 and Ed25519.
-
-The project inherits the existing FALCON/eSign research prototype.
-Preserve the original research behavior until it has been audited
-and covered by regression tests.
-
-## Technology
-- Python 3.11 for cryptography and PDF processing.
-- React, TypeScript, HTML and CSS for the frontend.
-- pywebview for the Windows desktop application.
-- FastAPI for backend services.
-- PostgreSQL for server-side data.
-- SQLite for local application data when necessary.
-- pytest for automated tests.
-
-## Cryptographic requirements
-- Ed25519 signs the first PDF state.
-- Falcon signs the subsequent state containing the Ed25519 signature.
-- Hybrid verification requires both signatures to be valid.
-- Public keys must be linked to a trusted signer identity and key pair.
-- Private keys and signing operations remain on the client.
-- Reject modifications after the final Falcon signature.
-- Never claim FIPS 206, CMS or PAdES compliance without evidence.
+This undergraduate thesis extends the inherited FALCON/eSign prototype. The current application is a local Windows desktop research prototype: Python 3.11, React/TypeScript, Vite, pywebview and WebView2. No server, database, account registry or remote signing service is implemented.
 
 ## Development rules
-- Analyze existing code before modifying it.
-- Do not rewrite the cryptographic implementation without justification.
-- Add regression tests before changing signing or verification behavior.
-- Never commit private keys, passwords or sensitive documents.
-- Make small, reviewable changes.
-- Do not push directly to main.
-- Ask before deleting files or changing repository history.
-- After each change, report modified files and test results.
+
+- Preserve the two-layer signature model: Ed25519 signs the first PDF state directly; Falcon-512 signs the 64-byte SHAKE256 prehash of the second state.
+- Verification requires a valid pair structure and both cryptographic checks. Do not imply signer identity, trusted time, formal hybrid security or standards compliance from this result.
+- Keep private keys and passwords local; never commit them, real vaults or personal documents.
+- Do not change the cryptographic implementation, signature format, measurement protocol or validated dependencies without a specific justification and regression evidence.
+- Keep source, test fixtures and packaging inputs at their existing paths. Generated QA captures, logs, build outputs and release binaries belong outside the source tree.
+- The original evidence snapshot is commit 6d781ffe154cec2b0352c16a07eede6752686843. Preserve its provenance, hashes and reported results.
+- Use a separate branch and a pull request for changes to the default branch. Do not rewrite history. Run the appropriate tests and report any skips, failures and unrun acceptance checks.
+
+See README.md and docs/README.md for setup, architecture and validation.
