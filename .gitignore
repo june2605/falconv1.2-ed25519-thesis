@@ -3,8 +3,10 @@ build/
 dist/
 __pycache__/
 *.spec
+!packaging/HybridSign.spec
 *.key
 *.iss
+!packaging/HybridSign.iss
 # Python environment
 .venv/
 venv/
@@ -25,6 +27,9 @@ htmlcov/
 key/
 keys/
 secrets/
+*.hvault
+.hybrid-vault-*
+demo-work/
 
 # Generated data
 *.db
@@ -38,3 +43,19 @@ esign_test.zip
 tmp/
 temp/
 *.tmp
+
+# Frontend generated artifacts and local evidence
+frontend/node_modules/
+frontend/dist/
+frontend/playwright-report/
+frontend/test-results/
+frontend/qa/*
+!frontend/qa/phase4c2a/
+frontend/qa/phase4c2a/*
+!frontend/qa/phase4c2a/release-manifest.json
+*.log
+*.exe
+*.zip
+*.hvault
+.DS_Store
+Thumbs.db
