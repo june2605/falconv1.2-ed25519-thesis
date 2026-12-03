@@ -1,5 +1,0 @@
-# Additional dependencies for the Windows source test environment.
-# Install after requirements-portable.txt. PyYAML is required at pytest collection.
-pytest==9.2.0
-PyYAML==6.0.3
-streamlit==1.66.1

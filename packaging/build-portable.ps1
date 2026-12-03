@@ -23,7 +23,7 @@ try {
     } finally { Pop-Location }
     & $pythonPath -m PyInstaller --distpath $DistPath --workpath $WorkPath packaging\HybridSign.spec
     if ($LASTEXITCODE -ne 0) { throw 'PyInstaller build failed.' }
-    Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'PORTABLE-README.txt') -Destination (Join-Path $DistPath 'HybridSign\README.txt')
+    Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'PORTABLE-INFO.txt') -Destination (Join-Path $DistPath 'HybridSign\README.txt')
     & $pythonPath -B packaging\notices.py (Join-Path $DistPath 'HybridSign')
     if ($LASTEXITCODE -ne 0) { throw 'Third-party notices could not be collected.' }
     & $pythonPath -B packaging\release_manifest.py (Join-Path $DistPath 'HybridSign')
