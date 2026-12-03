@@ -20,6 +20,10 @@ Median signing and export for 10 MiB PDF (ms; n=90 per cell):
 
 Median paired ratios on Windows: hybrid / Ed25519 1.559, hybrid / Falcon 2.049. These are medians of paired ratios, not ratios of pooled medians. PDF overhead: 394 B (Ed25519), 4,232 B (Falcon), 4,626 B (hybrid).
 
+## Trade-offs and scope
+
+On the tested Windows Server 2022 configuration, the hybrid median signing/export and independent verification times for a 10 MiB PDF were 253.525 ms and 80.014 ms. Relative to Falcon-512 alone, the hybrid container adds 394 bytes. Keeping the classical Ed25519 component alongside Falcon-512 is motivated by diversification during the post-quantum transition, not by speed or a claim that security levels add. The potential benefit depends on the security of the actual composition, its encoding and key binding. Both checks must pass, two key pairs must be protected, and failure of either component prevents acceptance. The prototype demonstrates feasibility for local PDF signing under the tested conditions; throughput under concurrent or bulk workloads, formal hybrid security, and CMS/PAdES interoperability are not established.
+
 ## Reproduction and evidence
 
 - [Detailed numerical tables](tables/phase5-5d-pdf-vi.md)
